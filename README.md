@@ -1,6 +1,6 @@
 # Oefenexamens
 
-Willekeurig gegenereerde oefenexamens in de stijl van de digitale toets (ANS). Open `index.html` in de browser, er is geen build of server nodig.
+Willekeurig gegenereerde oefenexamens in de stijl van de digitale toets (ANS).
 
 ## Structuur
 
