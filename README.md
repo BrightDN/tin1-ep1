@@ -30,7 +30,3 @@ Een hoofdvraag is `V(hoofdstukindex, [deelvraag, ...])`. De index telt vanaf 0 e
 | `op(vraag, [punt1, punt2, ...])` | open vraag | 1 per punt | zelf nakijken via afvinklijst |
 
 Punten per vraagtype pas je aan in `js/helpers.js`.
-
-## Online zetten
-
-GitHub, Settings, Pages, branch `main`, map `/ (root)`. De site staat daarna op `https://<gebruiker>.github.io/tin1-ep1/`.
